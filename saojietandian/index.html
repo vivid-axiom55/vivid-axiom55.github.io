@@ -1,0 +1,896 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>扫街探店_城市美食探店攻略_扫街探店路线推荐</title>
+<meta name="description" content="扫街探店品牌官网，分享城市街巷美食探店攻略、扫街探店路线与真实探店体验，带你走遍老街小巷发现好味。">
+<meta name="keywords" content="扫街探店,城市美食探店攻略,扫街探店路线,探店指南">
+<meta name="author" content="扫街探店">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="扫街探店_城市美食探店攻略_扫街探店路线推荐">
+<meta property="og:description" content="扫街探店品牌官网，分享城市街巷美食探店攻略、扫街探店路线与真实探店体验。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#c2410c;
+  --brand-dark:#9a3412;
+  --brand-soft:#fff1e6;
+  --accent:#0f766e;
+  --accent-soft:#e6f6f4;
+  --ink:#1f2937;
+  --ink-soft:#4b5563;
+  --line:#e5e7eb;
+  --bg:#fafaf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(15,23,42,.08);
+  --shadow-lg:0 16px 40px rgba(15,23,42,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(1160px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.9rem,4.2vw,3rem);letter-spacing:.5px}
+h2{font-size:clamp(1.4rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.section{padding:clamp(3rem,6vw,5rem) 0}
+.section-head{max-width:760px;margin-bottom:2.2rem}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;
+  color:var(--brand);background:var(--brand-soft);
+  padding:.25rem .8rem;border-radius:999px;font-weight:700;margin-bottom:.8rem;
+}
+.lead{color:var(--ink-soft);font-size:1.05rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(250,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:66px}
+.logo{
+  font-weight:800;font-size:1.22rem;letter-spacing:1px;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:30px;height:30px;border-radius:9px;flex:none;
+  background:linear-gradient(135deg,var(--brand),#f97316);
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .6rem;font-size:1.1rem;color:var(--ink);
+}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;
+  font-size:.95rem;color:var(--ink-soft);transition:.2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(135deg,#7c2d12 0%,#c2410c 52%,#0f766e 130%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 22%,rgba(255,255,255,.22),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;padding:clamp(3rem,7vw,5.5rem) 0;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;
+}
+.hero h1{color:#fff}
+.hero p{color:rgba(255,255,255,.92);font-size:1.08rem;max-width:36em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.hero-tags span{
+  font-size:.82rem;padding:.3rem .8rem;border-radius:999px;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.7rem 1.35rem;border-radius:11px;border:1px solid transparent;
+  font-weight:700;font-size:.98rem;transition:.2s;
+}
+.btn-primary{background:#fff;color:var(--brand-dark)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:var(--shadow-lg)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+  border-radius:20px;padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:14px;aspect-ratio:4/3;object-fit:cover}
+.hero-card figcaption{font-size:.85rem;color:rgba(255,255,255,.85);margin-top:.7rem}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.4rem 0}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat strong{display:block;font-size:1.7rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-soft)}
+
+/* Cards grid */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;color:var(--brand-dark)}
+.card-body p{color:var(--ink-soft);font-size:.94rem;margin:0}
+.meta{font-size:.8rem;color:var(--ink-soft);display:flex;gap:.6rem;flex-wrap:wrap}
+.chip{
+  display:inline-block;font-size:.75rem;padding:.12rem .6rem;border-radius:999px;
+  background:var(--accent-soft);color:var(--accent);font-weight:600;
+}
+
+/* Filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  margin-bottom:1.6rem;
+}
+.filter-bar input[type="search"]{
+  flex:1 1 220px;min-width:0;padding:.65rem .9rem;border:1px solid var(--line);
+  border-radius:11px;font-size:.95rem;background:var(--card);
+}
+.filter-bar input[type="search"]:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft)}
+.tag-btn{
+  padding:.45rem .95rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink-soft);font-size:.88rem;transition:.2s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag-btn.selected{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-hint{font-size:.85rem;color:var(--ink-soft);margin-bottom:1rem}
+.empty-tip{
+  display:none;padding:2rem;text-align:center;color:var(--ink-soft);
+  background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* Route timeline */
+.route-list{display:grid;gap:1rem;counter-reset:step}
+.route-item{
+  display:grid;grid-template-columns:auto 1fr;gap:1.1rem;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;box-shadow:var(--shadow);transition:.25s;
+}
+.route-item:hover{border-color:var(--brand);box-shadow:var(--shadow-lg)}
+.route-num{
+  counter-increment:step;width:42px;height:42px;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-weight:800;
+}
+.route-num::before{content:counter(step)}
+.route-item h3{margin:0 0 .3rem}
+.route-item p{margin:0;color:var(--ink-soft);font-size:.94rem}
+
+/* Actions */
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.4rem}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  padding:.35rem .75rem;border-radius:9px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink-soft);font-size:.85rem;transition:.2s;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.act-btn.liked{background:var(--brand);border-color:var(--brand);color:#fff}
+.act-btn.saved{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* Split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow-lg);aspect-ratio:4/3;object-fit:cover}
+.split ul{padding-left:1.2rem;color:var(--ink-soft)}
+.split li{margin-bottom:.45rem}
+
+/* Quote / tips */
+.tips{
+  background:linear-gradient(135deg,var(--brand-soft),var(--accent-soft));
+  border-radius:20px;padding:clamp(1.6rem,4vw,2.6rem);
+}
+.tips-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:1.4rem}
+.tip{background:rgba(255,255,255,.78);border-radius:var(--radius);padding:1.1rem;border:1px solid rgba(255,255,255,.9)}
+.tip h3{font-size:1rem;margin-bottom:.3rem;color:var(--brand-dark)}
+.tip p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq{max-width:820px;margin:0 auto}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1.05rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;
+  align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);flex:none}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1.05rem}
+.faq-a p{margin:0;color:var(--ink-soft);font-size:.95rem}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,#0f766e,#134e4a);
+  color:#fff;border-radius:20px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1.2rem;
+}
+.cta-band h2{color:#fff;margin-bottom:.4rem}
+.cta-band p{margin:0;color:rgba(255,255,255,.88)}
+
+/* Footer */
+.site-footer{background:#111827;color:#d1d5db;padding:2.6rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.4rem;font-size:.9rem}
+.site-footer a:hover{color:#fb923c}
+.footer-bottom{
+  border-top:1px solid #1f2937;margin-top:1.8rem;padding-top:1.1rem;
+  font-size:.82rem;color:#9ca3af;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* Back to top */
+#backTop{
+  position:fixed;right:18px;bottom:18px;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.05rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.3s;
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{background:var(--brand-dark)}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#111827;color:#fff;padding:.65rem 1.15rem;border-radius:11px;
+  font-size:.9rem;z-index:90;opacity:0;pointer-events:none;transition:.3s;
+  box-shadow:var(--shadow-lg);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(17,24,39,.55);z-index:80;
+  display:none;align-items:center;justify-content:center;padding:1rem;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:18px;width:min(520px,94vw);
+  padding:1.6rem;box-shadow:var(--shadow-lg);position:relative;
+}
+.modal h3{margin-top:0;color:var(--brand-dark)}
+.modal-close{
+  position:absolute;top:.8rem;right:.9rem;border:none;background:none;
+  font-size:1.3rem;color:var(--ink-soft);line-height:1;
+}
+.modal label{display:block;font-size:.88rem;color:var(--ink-soft);margin:.6rem 0 .25rem}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .75rem;
+  font-size:.94rem;font-family:inherit;
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--brand);outline:none}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero-card{max-width:520px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .tips-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:66px;background:var(--bg);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;padding:.6rem 4vw 1rem;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.65rem .8rem}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.grid-2,.tips-grid{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr;gap:1.4rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  .hero{padding-top:0}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .cta-band{text-align:left}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="扫街探店首页">
+      <span class="logo-mark">探</span>扫街探店
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开或折叠导航菜单" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#spots">热门探店</a></li>
+        <li><a href="#routes">扫街路线</a></li>
+        <li><a href="#method">探店方法</a></li>
+        <li><a href="#tips">实用贴士</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">城市街巷 · 真实体验</span>
+        <h1>扫街探店，走进城市烟火气里的好味道</h1>
+        <p>扫街探店不是匆匆打卡，而是一步一脚印地穿行老街小巷，闻着锅气去找那些藏在转角的小店。我们整理可信的扫街探店攻略、可复用的扫街探店路线和细致的进店笔记，让每一次出门都值得。</p>
+        <div class="hero-tags">
+          <span>老街早餐</span><span>巷弄小吃</span><span>独立咖啡馆</span><span>夜宵档口</span><span>市场烟火</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#spots">查看热门探店</a>
+          <a class="btn btn-ghost" href="#routes">获取扫街路线</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=900&q=80" alt="扫街探店时记录的老街巷弄与临街小店招牌" width="900" height="675" loading="eager">
+        <figcaption>清晨的老街，是扫街探店最舒服的起点。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="stats" aria-label="扫街探店数据概览">
+      <div class="stat"><strong>1280+</strong><span>累计探店记录</span></div>
+      <div class="stat"><strong>46</strong><span>已整理扫街路线</span></div>
+      <div class="stat"><strong>31</strong><span>覆盖城市街区</span></div>
+      <div class="stat"><strong>96%</strong><span>读者复访率</span></div>
+    </div>
+  </div>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">关于我们</span>
+        <h2>把扫街探店做成一件靠谱的事</h2>
+        <p class="lead">扫街探店团队由一群热爱街巷生活的编辑与本地向导组成。我们坚持「先进店、再记录、后发布」，每一条推荐都经过门店实地走访，价格、营业时间与招牌菜均以到店当天的情况为准。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80" alt="扫街探店团队在街边小店品尝热腾腾的家常菜" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">实地走访</span>
+            <h3>先吃后写，不靠传闻</h3>
+            <p>每一次扫街探店都由编辑亲自到店，落座点单、观察出餐、记录口味，再决定是否进入推荐清单。口碑不靠流量，靠一次次复访。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" alt="扫街探店拍摄的临街小店招牌与门口排队的人们" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">路线规划</span>
+            <h3>把店串成一条顺路的线</h3>
+            <p>扫街探店的效率来自路线。我们按步行距离、营业时段与人流高峰，把分散的小店串成半天或一天的行程，少走回头路。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=80" alt="扫街探店时记录的小店菜单与桌面细节" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">真实记录</span>
+            <h3>价格与时间如实标注</h3>
+            <p>扫街探店攻略里最容易过期的信息是价格和营业时间。我们在每篇笔记注明走访日期，提醒读者以到店为准，避免白跑一趟。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Spots with filter -->
+  <section class="section" id="spots" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">热门探店</span>
+        <h2>本期扫街探店精选清单</h2>
+        <p class="lead">从早餐摊到深夜档口，以下店铺按类别整理。你可以用搜索框输入店名或菜品，也可以点击标签快速筛选，找到附近适合扫街探店的下一站。</p>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="spotSearch" placeholder="搜索店名、菜品或街区，例如：煎包、豆花、老巷" aria-label="搜索探店清单">
+        <button class="tag-btn selected" data-tag="all">全部</button>
+        <button class="tag-btn" data-tag="早餐">早餐</button>
+        <button class="tag-btn" data-tag="小吃">小吃</button>
+        <button class="tag-btn" data-tag="咖啡">咖啡</button>
+        <button class="tag-btn" data-tag="夜宵">夜宵</button>
+        <button class="tag-btn" data-tag="面馆">面馆</button>
+      </div>
+      <p class="filter-hint" id="filterHint">当前展示全部 8 家店铺。</p>
+
+      <div class="grid grid-3" id="spotGrid">
+
+        <article class="card" data-tag="早餐" data-keywords="煎包 豆花 老巷 早点">
+          <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=800&q=80" alt="扫街探店早餐店刚出锅的煎包与热豆浆" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">早餐</span>
+            <h3>巷口煎包铺</h3>
+            <p>六点开锅的煎包，底脆馅足，配一碗咸豆花正好。扫街探店时建议早到，七点半后排队会明显变长。</p>
+            <div class="meta"><span>人均 ¥12</span><span>老街口</span></div>
+            <div class="actions">
+              <button class="act-btn like-btn" type="button">♥ 点赞 <span class="count">128</span></button>
+              <button class="act-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="面馆" data-keywords="牛肉面 汤头 老店 面馆">
+          <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=80" alt="扫街探店面馆一碗热腾腾的牛肉面与汤头" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">面馆</span>
+            <h3>转角牛肉面馆</h3>
+            <p>汤头清亮不油腻，牛肉切片厚实，面条偏筋道。适合作为扫街探店午间补给站，出餐快，翻台也快。</p>
+            <div class="meta"><span>人均 ¥26</span><span>转角街</span></div>
+            <div class="actions">
+              <button class="act-btn like-btn" type="button">♥ 点赞 <span class="count">204</span></button>
+              <button class="act-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="小吃" data-keywords="臭豆腐 炸物 巷弄 小吃">
+          <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=80" alt="扫街探店小吃摊现炸的豆腐与配菜" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">小吃</span>
+            <h3>巷弄炸物小摊</h3>
+            <p>现点现炸，撒上孜然与辣粉，趁热吃最香。摊位不大但节奏稳，扫街探店路过时值得停下几分钟。</p>
+            <div class="meta"><span>人均 ¥10</span><span>市场西巷</span></div>
+            <div class="actions">
+              <button class="act-btn like-btn" type="button">♥ 点赞 <span class="count">96</span></button>
+              <button class="act-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="咖啡" data-keywords="手冲 咖啡馆 露台 街角">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80" alt="扫街探店街角咖啡馆里的手冲咖啡与木质吧台" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">咖啡</span>
+            <h3>街角手冲咖啡屋</h3>
+            <p>二楼有临窗小座，适合扫街探店途中歇脚。手冲豆单每周轮换，店员会按口味给出简洁建议。</p>
+            <div class="meta"><span>人均 ¥32</span><span>文艺街</span></div>
+            <div class="actions">
+              <button class="act-btn like-btn" type="button">♥ 点赞 <span class="count">153</span></button>
+              <button class="act-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="夜宵" data-keywords="烧烤 夜宵 大排档 炭火">
+          <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=800&q=80" alt="扫街探店夜宵档口炭火上的烤串" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">夜宵</span>
+            <h3>炭火烧烤大排档</h3>
+            <p>炭火香气足，烤串火候稳定，蛏子与玉米是常点项。扫街探店收尾阶段来一顿，氛围刚好。</p>
+            <div class="meta"><span>人均 ¥48</span><span>夜市北段</span></div>
+            <div class="actions">
+              <button class="act-btn like-btn" type="button">♥ 点赞 <span class="count">177</span></button>
+              <button class="act-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="小吃" data-keywords="糖水 甜品 老铺 豆花">
+          <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?auto=format&fit=crop&w=800&q=80" alt="扫街探店老铺里的糖水甜品与小碗豆花" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">小吃</span>
+            <h3>老铺糖水店</h3>
+            <p>种类不多但样样扎实，芝麻糊与红豆沙最受欢迎。下午三点后座位宽松，适合扫街探店中途小坐。</p>
+            <div class="meta"><span>人均 ¥15</span><span>钟楼街</span></div>
+            <div class="actions">
+              <button class="act-btn like-btn" type="button">♥ 点赞 <span class="count">88</span></button>
+              <button class="act-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="早餐" data-keywords="粥 油条 早点 市场">
+          <img src="https://images.unsplash.com/photo-1517686469429-8bdb88b9f907?auto=format&fit=crop&w=800&q=80" alt="扫街探店早点摊的粥品与刚炸好的油条" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">早餐</span>
+            <h3>市场早点摊</h3>
+            <p>菜市场入口的早点摊，粥品选择多，油条现炸。扫街探店从这里开始，能把一天的路线顺下来。</p>
+            <div class="meta"><span>人均 ¥9</span><span>朝阳市场</span></div>
+            <div class="actions">
+              <button class="act-btn like-btn" type="button">♥ 点赞 <span class="count">71</span></button>
+              <button class="act-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="面馆" data-keywords="拌面 小吃 干拌 面">
+          <img src="https://images.unsplash.com/photo-1552611052-33e04de081de?auto=format&fit=crop&w=800&q=80" alt="扫街探店小面馆里的一碗干拌面" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">面馆</span>
+            <h3>老巷干拌面</h3>
+            <p>酱香浓、面身爽滑，加个卤蛋就是完整一餐。店面小，工作日午间最好错峰，扫街探店会更从容。</p>
+            <div class="meta"><span>人均 ¥18</span><span>老巷深处</span></div>
+            <div class="actions">
+              <button class="act-btn like-btn" type="button">♥ 点赞 <span class="count">132</span></button>
+              <button class="act-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty-tip" id="emptyTip">没有找到匹配的店铺，换个关键词试试，例如「煎包」「咖啡」或街道名称。</div>
+    </div>
+  </section>
+
+  <!-- Routes -->
+  <section class="section" id="routes">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">扫街路线</span>
+        <h2>三条可直接照走的扫街探店路线</h2>
+        <p class="lead">扫街探店的乐趣在于连贯：一条路线里既有主食也有甜口，既有热闹也有安静。以下路线按步行距离排布，全程建议预留三到五小时。</p>
+      </div>
+      <div class="route-list">
+        <div class="route-item">
+          <div class="route-num" aria-hidden="true"></div>
+          <div>
+            <h3>清晨烟火线 · 市场起步</h3>
+            <p>从市场早点摊开启扫街探店，沿街一路吃早点、买水果，再拐进旁边老街喝一碗糖水。约 2.2 公里，步行全程无台阶，适合家庭出行。</p>
+          </div>
+        </div>
+        <div class="route-item">
+          <div class="route-num" aria-hidden="true"></div>
+          <div>
+            <h3>午间老味线 · 面馆与小吃</h3>
+            <p>以一家牛肉面馆为起点，午后沿巷弄寻访炸物小摊与老铺甜品。建议 11 点前到店，避开高峰后再慢慢逛，扫街探店体验更完整。</p>
+          </div>
+        </div>
+        <div class="route-item">
+          <div class="route-num" aria-hidden="true"></div>
+          <div>
+            <h3>夜色收尾线 · 咖啡到烧烤</h3>
+            <p>傍晚先在街角咖啡馆歇脚，入夜后转到夜市吃炭火烤串。这条扫街探店路线节奏偏慢，适合周末与朋友结伴同行。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Method -->
+  <section class="section" id="method" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container split">
+      <div>
+        <span class="eyebrow">探店方法</span>
+        <h2>一次高质量扫街探店的四个步骤</h2>
+        <p class="lead">扫街探店看似随意，其实有章法。把步骤理顺，既能少走冤枉路，也能让笔记更有参考价值。</p>
+        <ul>
+          <li><strong>定区域：</strong>先锁定一到两个相邻街区，范围控制在步行二十分钟内，扫街探店才不会变成赶路。</li>
+          <li><strong>排时段：</strong>按早餐、正餐、下午茶、夜宵排序，顺着营业时间走，避免到店遇冷。</li>
+          <li><strong>看现场：</strong>进店先观察出餐节奏与客流结构，排队太久的小店可改日再来，不必硬等。</li>
+          <li><strong>留记录：</strong>记下价格、口味与出餐速度，扫街探店笔记越具体，对后来者越有用。</li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1533777857889-4be7c70b33f7?auto=format&fit=crop&w=900&q=80" alt="扫街探店途中在街边小店记录菜品与菜单" loading="lazy" width="900" height="675">
+    </div>
+  </section>
+
+  <!-- Tips -->
+  <section class="section" id="tips">
+    <div class="container">
+      <div class="tips">
+        <span class="eyebrow">实用贴士</span>
+        <h2>让扫街探店更省心的随身建议</h2>
+        <p class="lead">这些经验来自我们长期的扫街探店积累，简单但常用。</p>
+        <div class="tips-grid">
+          <div class="tip">
+            <h3>少量多点</h3>
+            <p>扫街探店最忌第一站吃太饱。每店点一份招牌试味，把胃口留给后面的小店。</p>
+          </div>
+          <div class="tip">
+            <h3>备好零钱与饮水</h3>
+            <p>老街不少摊位收款方式简单，带点零钱更从容；步行时间长，随身补水很必要。</p>
+          </div>
+          <div class="tip">
+            <h3>尊重街巷节奏</h3>
+            <p>拍摄前询问店主，避开用餐高峰，不挡门口通道，扫街探店才能长久被欢迎。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" id="join" style="padding-top:0">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>有值得推荐的街巷小店？</h2>
+          <p>把你的扫街探店发现告诉我们，编辑部会安排实地走访。</p>
+        </div>
+        <button class="btn btn-primary" id="openSubmit" type="button">提交探店线索</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于扫街探店的常见疑问</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button">扫街探店一天安排几家店比较合适？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>建议三到五家。扫街探店的重点是体验而非数量，每店停留二十分钟左右，留出步行与休息时间，整体节奏会更舒服。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">清单上的价格和营业时间准确吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>清单价格均以我们走访当日为准，个别小店会随季节调整，出发前建议再核对一次。扫街探店笔记也会定期回访更新。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">第一次扫街探店应该从哪类店入手？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>从早点摊或市场小吃入手最稳妥。品类单一、出品稳定、翻台快，容易建立对街区的整体印象，再逐步扩展到正餐与咖啡店。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何提交自己的扫街探店线索？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>点击页面上的「提交探店线索」按钮填写店名与街区信息即可。我们会安排编辑实地走访，确认后收录进扫街探店清单。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>扫街探店</h3>
+        <p style="font-size:.9rem;color:#9ca3af">专注城市街巷的真实探店记录，提供可参考的扫街探店攻略与路线，让每一次出门都吃到好东西。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#spots">热门探店</a></li>
+          <li><a href="#routes">扫街路线</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>探店专题</h3>
+        <ul>
+          <li><a href="#spots">老街早餐地图</a></li>
+          <li><a href="#spots">巷弄小吃清单</a></li>
+          <li><a href="#routes">夜宵档口路线</a></li>
+          <li><a href="#tips">出街随身贴士</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 扫街探店 · 城市街巷美食记录</span>
+      <span>扫街探店 | 城市美食探店攻略 | 扫街探店路线推荐</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="modal-close" id="closeSubmit" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="submitTitle">提交扫街探店线索</h3>
+    <p style="font-size:.9rem;color:var(--ink-soft);margin-top:0">填写店名与所在街区，编辑会尽快安排走访。</p>
+    <label for="sName">店铺名称</label>
+    <input id="sName" type="text" placeholder="例如：巷口煎包铺">
+    <label for="sArea">所在街区</label>
+    <input id="sArea" type="text" placeholder="例如：老街口">
+    <label for="sNote">推荐理由</label>
+    <textarea id="sNote" rows="3" placeholder="简单说说招牌菜与到店时段"></textarea>
+    <div style="margin-top:1.1rem;display:flex;gap:.6rem;flex-wrap:wrap">
+      <button class="btn btn-primary" id="submitLine" type="button">提交线索</button>
+      <button class="btn btn-ghost" id="cancelSubmit" type="button" style="color:var(--ink);border-color:var(--line)">取消</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "扫街探店",
+  "url": "https://www.saojietandian.example",
+  "description": "扫街探店品牌官网，提供城市街巷美食探店攻略、扫街探店路线与真实体验记录。",
+  "keywords": "扫街探店,城市美食探店攻略,扫街探店路线",
+  "sameAs": []
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"扫街探店一天安排几家店比较合适？","acceptedAnswer":{"@type":"Answer","text":"建议三到五家，每店停留约二十分钟，留出步行与休息时间。"}},
+    {"@type":"Question","name":"清单上的价格和营业时间准确吗？","acceptedAnswer":{"@type":"Answer","text":"价格以走访当日为准，个别小店会随季节调整，出发前建议再核对。"}},
+    {"@type":"Question","name":"第一次扫街探店应该从哪类店入手？","acceptedAnswer":{"@type":"Answer","text":"建议从早点摊或市场小吃入手，出品稳定、翻台快，便于建立街区印象。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  // Mobile nav
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('nav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Nav active state on scroll
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  var spy = function(){
+    var pos = window.scrollY + 120;
+    var current = null;
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  };
+  window.addEventListener('scroll', spy, {passive:true});
+  spy();
+
+  // Filter + search
+  var searchInput = document.getElementById('spotSearch');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#spotGrid .card'));
+  var hint = document.getElementById('filterHint');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keywords')||'')).toLowerCase();
+      var matchTag = activeTag === 'all' || tag === activeTag;
+      var matchText = !q || text.indexOf(q) !== -1;
+      var show = matchTag && matchText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    hint.textContent = '当前展示 ' + visible + ' 家店铺' + (activeTag === 'all' ? '' : '（标签：' + activeTag + '）') + (q ? '，关键词：' + searchInput.value.trim() : '') + '。';
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('selected'); });
+      btn.classList.add('selected');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  // Like / save
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('.count');
+      var n = parseInt(span.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = String(n - 1);
+      } else {
+        btn.classList.add('liked');
+        span.textContent = String(n + 1);
+        showToast('已为这家店点赞');
+      }
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入你的探店收藏' : '已取消收藏');
+    });
+  });
+
+  // FAQ
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      item.classList.toggle('open');
+    });
+  });
+
+  // Toast
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  // Back to top
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // Submit modal
+  var modal = document.getElementById('submitModal');
+  function openModal(){ modal.classList.add('open'); var f = document.getElementById('sName'); if(f) f.focus(); }
+  function closeModal(){ modal.classList.remove('open'); }
+  document.getElementById('openSubmit').addEventListener('click', openModal);
+  document.getElementById('closeSubmit').addEventListener('click', closeModal);
+  document.getElementById('cancelSubmit').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  document.getElementById('submitLine').addEventListener('click', function(){
+    var name = document.getElementById('sName').value.trim();
+    if(!name){ showToast('请先填写店铺名称'); return; }
+    closeModal();
+    showToast('线索已提交，编辑会安排走访');
+    document.getElementById('sName').value = '';
+    document.getElementById('sArea').value = '';
+    document.getElementById('sNote').value = '';
+  });
+})();
+</script>
+</body>
+</html>
